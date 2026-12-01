@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -344,7 +345,7 @@ PluginComponent {
                         anchors { fill: parent; margins: Theme.spacingS }
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "vpn_key"
                             size: Theme.fontSizeMedium
                             color: Theme.primary
